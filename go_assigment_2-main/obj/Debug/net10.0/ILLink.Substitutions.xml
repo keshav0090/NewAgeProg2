@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="go_assigment_2">
+    <resource name="FSharpSignatureData.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpOptimizationData.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.go_assigment_2" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.go_assigment_2" action="remove"></resource>
+  </assembly>
+</linker>

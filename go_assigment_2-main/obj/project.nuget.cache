@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0hYbSZMsuTQ=",
+  "success": true,
+  "projectFilePath": "D:\\go_assigment_2\\go_assigment_2.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\suspi\\.nuget\\packages\\fsharp.core\\10.0.100\\fsharp.core.10.0.100.nupkg.sha512"
+  ],
+  "logs": []
+}
